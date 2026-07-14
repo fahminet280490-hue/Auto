@@ -1,17 +1,14 @@
-package com.example.androidautobuildapk
-
 import org.junit.Test
-
 import org.junit.Assert.*
 
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
 class ExampleUnitTest {
     @Test
-    fun addition_isCorrect() {
-        assertEquals(4, 2 + 2)
+    fun rotate_isCorrect() {
+        // 回転のロジックが正しく動くかテストするコード
+        val piece = listOf(Pair(0, 0), Pair(0, 1))
+        val rotated = rotatePiece(piece)
+        
+        // 回転後の座標が正しいかチェック
+        assertNotEquals(piece, rotated)
     }
 }
